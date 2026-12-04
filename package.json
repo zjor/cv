@@ -6,7 +6,8 @@
   "scripts": {
     "render": "node render.js",
     "watch": "node render.js --watch",
-    "pdf": "node render.js --pdf"
+    "pdf": "node render.js --pdf",
+    "serve": "python3 -m http.server 8000 -d dist"
   },
   "repository": {
     "type": "git",
@@ -23,8 +24,14 @@
   },
   "homepage": "https://github.com/zjor/cv#readme",
   "dependencies": {
-    "handlebars": "^4.7.8",
-    "js-yaml": "^4.1.0",
-    "puppeteer": "^24.10.2"
+    "handlebars": "^4.7.10",
+    "js-yaml": "^4.3.2"
+  },
+  "devDependencies": {
+    "puppeteer": "^26.0.0"
+  },
+  "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": ">=22"
   }
 }
