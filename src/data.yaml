@@ -7,7 +7,9 @@ thumbnailUrl: https://res.cloudinary.com/zjor-storage/image/upload/c_scale,e_imp
 
 info:
   github: https://github.com/zjor
+  githubLabel: github.com/zjor
   linkedin: https://www.linkedin.com/in/sergey-royz/
+  linkedinLabel: linkedin.com/in/sergey-royz
   medium: https://medium.com/@zjor
   youtube: https://www.youtube.com/c/SergeyRoyz/videos
   instagram: https://www.instagram.com/sergey.royz/
@@ -15,43 +17,75 @@ info:
   email: zjor.se@gmail.com
   location: Prague, Czech Republic
 
-position: Head of Technology
-profile: |
-  Software engineer with leadership abilities and scientific background. 
-  Strong analytical and reasoning skills, experience in working in international team. 
-  Able to learn new technologies and use them effectively. 
-  Experienced in architecting and design of complex solutions.
+position: CTO · Head of Technology
+profile: >
+  CTO and hands-on engineer with 20 years in software.
+  I build technology teams and systems from scratch,
+  and I replace legacy ones without stopping the business.
+  Background in applied mathematics and physics (MIPT).
 
+# Short tags for the sidebar
 skills:
-  - "Programming & Frameworks: Java, Spring, Python, TS/JS, React/Vue/Svelte, HTML, CSS, Mobile Development"
-  - "AI & Machine Learning: LLM Integration (OpenAI, Anthropic Claude), RAG Systems, Agentic AI Architectures"
-  - "Cloud & DevOps: Docker, Kubernetes, CI/CD (Jenkins), AWS, Microservices Architecture, Infrastructure as Code"
-  - "Databases: PostgreSQL, MySQL, MongoDB"
-  - "Development Tools: Git, IntelliJ IDEA, Linux, macOS"
-  - "Languages: English (fluent), Czech (fluent), Russian (native)"
+  - Team building
+  - Architecture
+  - LLM / RAG
+  - Agentic AI
+  - Java
+  - Spring
+  - Python
+  - TypeScript
+  - React
+  - AWS
+  - Kubernetes
+  - Docker
+  - PostgreSQL
 
+languages:
+  - name: English
+    level: fluent
+  - name: Czech
+    level: fluent
+  - name: Russian
+    level: native
+
+# All jobs, newest first. This list is the source of truth: do not delete jobs.
+# `display` controls how a job is shown:
+#   full   — role, company, dates and achievements (default when omitted)
+#   brief  — one line under "Earlier career", with years only
+#   hidden — kept here, not shown
+# `achievements` are shown in full mode. `archive` keeps older wording and
+# `technologies` keeps the stack; neither is shown, both are here for reuse.
 experience:
-  # ION Water
   - position: ION Water for Multifamily LLC
-    location: Prague, Czech Republic
+    display: full
+    location: Prague
     url: https://ionwater.io/
     role: CTO
-    term: Dec 2022 - present
+    term: Dec 2022 – present
     achievements:
+      - Replaced the legacy IT department and rebuilt all systems from scratch
+      - Migrated business operations to the new systems with <b>zero downtime</b>
+      - Cut IT maintenance costs <b>8×</b>
+      - Hired and led a new technology team
+    archive:
       - Replaced legacy IT department and rebuilt all systems from scratch
       - Migrated business operations to new systems with zero downtime
       - Reduced IT maintenance costs by 8x compared to previous solution
       - Assembled and led a new high-performing technology team
       - Modernized infrastructure and established scalable technical foundation
 
-  # Swipelux OU
   - position: Swipelux OÜ
-    location: Prague, Czech Republic
+    display: full
+    location: Prague
     url: https://swipelux.com/
-    icon: https://assets-mfv9c5.s3.eu-central-1.amazonaws.com/swipelux-logo_v1.0.svg
     role: CTO
-    term: Dec 2020 - Feb 2022
+    term: Dec 2020 – Feb 2022
     achievements:
+      - Built the first MVP and designed the system architecture
+      - Built and led the engineering team from zero
+      - Led the product from concept to market launch
+      - Supported a successful angel funding round
+    archive:
       - Developed the first MVP and designed system architecture
       - Assembled and managed the technical development team
       - Integrated third-party solutions and external APIs
@@ -59,62 +93,66 @@ experience:
       - Built the technical team from the ground up
       - Led product development from concept to market launch
 
-  # TopTal
-  - position: TopTal Inc.
-    location: Prague, Czech Republic
+  - position: Toptal
+    display: full
+    location: Prague
     url: https://topt.al/Pecd3A
-    icon: images/toptal-logo.svg
-    role: Senior Software Engineer - self-employed
-    term: May 2019 - present
+    role: Senior Software Engineer (freelance)
+    term: May 2019 – present
     achievements:
+      - Delivered projects for international clients across several tech stacks, as solo contributor and in teams
+    archive:
       - Delivered solutions across multiple technology stacks for diverse client projects
       - Contributed effectively both as solo contributor and team member
       - Maintained high client satisfaction and consistent project delivery standards
       - Adapted quickly to varying technical requirements and international team collaboration
 
-  # GoEuro s.r.o.
-  - position: Omio.com (former GoEuro s.r.o.)
-    location: Prague, Czech Republic
+  - position: Omio (former GoEuro)
+    display: full
+    location: Prague
     url: https://www.omio.com/
     role: Senior Software Engineer
-    term: Sept 2018 - Apr 2019
+    term: Sep 2018 – Apr 2019
     achievements:
       - Integrated several 3rd-party ferry providers into the core product
-      - Desiged architecture for aggregators support
+      - Designed architecture for aggregator support
       - Developed several microservices with Spring Boot
     technologies: Spring Boot, Kubernetes, Couchbase, MySQL
 
-  # Cisco s.r.o.
   - position: Cisco Systems
-    location: Prague, Czech Republic
+    display: full
+    location: Prague
     url: https://www.cisco.com/
     role: Senior Software Engineer
-    term: Feb 2017 - Jul 2018
+    term: Feb 2017 – Jul 2018
     achievements:
-      - Implemented variuos microservices with Spring Boot
-      - Preparing infrastructure for handling increasing volumes of data
-      - Rrefactored flows in Apache Storm
+      - Built Spring Boot microservices for high-volume data processing
+      - Containerized services and prepared migration to AWS
+    archive:
+      - Implemented various microservices with Spring Boot
+      - Prepared infrastructure for handling increasing volumes of data
+      - Refactored flows in Apache Storm
       - Containerization and preparing infrastructure for migration to AWS
     technologies: Spring Boot, Apache Storm, Docker, AWS, RabbitMQ, Avro, Parquet
 
-  # HPE s.r.o.
-  - position: HewlettPackard Enterprise
-    location: Prague, Czech Republic
+  - position: Hewlett Packard Enterprise
+    display: brief
+    location: Prague
     url: https://www.hpe.com/
     role: Software Designer
-    term: Aug 2016 - Dec 2016
+    term: Aug 2016 – Dec 2016
     achievements:
       - Bug-fixing in Operations Analysis project
       - Component dockerization
       - Development of ChatOps bot
     technologies: Java 8, Apache Kafka, Docker, Ansible, Hubot, CoffeeScript
 
-  # instabank
   - position: Instabank
-    location: Prague, Czech Republic
+    display: brief
+    location: Prague
     url: https://upupapp.com/
     role: Lead Software Engineer
-    term: Sept 2012 - Aug 2016
+    term: Sep 2012 – Aug 2016
     achievements:
       - Architecture design and backend development for <a href="http://upupapp.com">upupapp.com</a>
       - Implemented deposits support in current product
@@ -122,51 +160,50 @@ experience:
       - Redesigned card order process
       - Integrated card-to-card payment provider (Arius)
       - Implemented core services on backend at earlier stages of the project
-    technologies: j2ee, java8, spring (webmvc, security), hibernate (criteria api), maven, git, jenkins, docker, python, django, PlayFramwork (1.2.x), html, css (bootstrap, materialisecss), js (angularJs), nodeJs, bash-scripting
+    technologies: j2ee, java8, spring (webmvc, security), hibernate (criteria api), maven, git, jenkins, docker, python, django, PlayFramework (1.2.x), html, css (bootstrap, materializecss), js (angularJs), nodeJs, bash-scripting
 
-  # idamobile
   - position: iDaMobile
-    location: Moscow, Russia
-    url: https://www.netcracker.com/
+    display: brief
+    location: Moscow
     role: Lead Software Engineer
-    term: Mar 2011 - Sept 2012
+    term: Mar 2011 – Sep 2012
     achievements:
       - Participated in technical negotiations with customers
-      - Designed architacture of mobile banking apps and backend
+      - Designed architecture of mobile banking apps and backend
       - Developed an Android app for various banks <a href="https://tinkoff.ru">Tinkoff Bank</a>, <a href="http://www.ubrr.ru/">InvestBank</a>, <a href="http://www.eubank.ru/">European Union Bank</a>
       - Developed an Android app and backend for mobile banking solution for <a href="http://homecredit.ru/">HomeCredit Bank</a>
     technologies: java, android, sqlLite, html, css, postgres, Talend Open Studio, google protobuf, guice DI
 
-  # NetCracker - 2
   - position: NetCracker
-    location: Moscow, Russia
+    display: brief
+    location: Moscow
     url: https://www.netcracker.com/
     role: Lead Software Engineer
-    term: Feb 2010 - Mar 2011
+    term: Feb 2010 – Mar 2011
     achievements:
       - Designed architecture for femtocell device management system
       - Participated in business analysis and negotiation with a customer (Kuala-Lumpur, Malaysia)
       - Designed architecture and implemented Blackberry app for workforce management
     technologies: j2ee, j2me, oracle, pl\sql
 
-  # Yandex
   - position: Yandex
-    location: Moscow, Russia
-    url: https://www.netcracker.com/
+    display: brief
+    location: Moscow
+    url: https://yandex.com/
     role: Software Engineer
-    term: Oct 2009 - Feb 2010
+    term: Oct 2009 – Feb 2010
     achievements:
       - Integration support and deployment (MySQL, ETL)
       - Improved internal report tools (J2SE, Swing)
       - Integrated data mining tool (MatrixNet)
     technologies: java (swing), mysql, Talend Open Studio
 
-  # NetCracker - 1
   - position: NetCracker
-    location: Moscow, Russia
+    display: brief
+    location: Moscow
     url: https://www.netcracker.com/
     role: J2EE Developer
-    term: Sept 2005 - Sept 2009
+    term: Sep 2005 – Sep 2009
     achievements:
       - Developed integration with various systems (Web Services, FTP, LDAP)
       - Product support at customer's site (Brussels, Belgium)
@@ -174,23 +211,28 @@ experience:
       - Developed Eclipse RCP plug-in for graphical merge of business processes (GMF, EMF)
     technologies: j2ee, swt, eclipse plugin development, oracle, pl\sql, SOAP, XPath, LDAP
 
+school: Moscow Institute of Physics and Technology
 education:
-  - degree: M.S.E. in Computer and Information Science
-    term: 2006 - 2009
-    name: Moscow Institute of Physics and Technology
-    location: Russia
-    description: |
-      Graduate coursework: mechanical deformation simulation, parallel algorithms
-  - degree: B.S.E. in Applied Mathematics and Physics
-    term: 2003 - 2006
-    name: Moscow Institute of Physics and Technology
-    location: Russia
-    description: |
-      Undergraduate coursework: scientific data visualization, fluid simulation
+  - degree: M.S.
+    field: Computer Science
+    year: "2009"
+    description: "Graduate coursework: mechanical deformation simulation, parallel algorithms"
+  - degree: B.S.
+    field: Applied Math & Physics
+    year: "2006"
+    description: "Undergraduate coursework: scientific data visualization, fluid simulation"
 
-extra-experience:
-  - "Courses: Coursera (FunProg, Scala, 2014), Stanford Online (ML, Octave, 2011)"
-  - "Certificate: SQL DML Specialist [All requirements] #B08019015/03.01.2008, (sql-ex.ru)"
-  - "Instructor (2007-2010): Taught full-credit Computer Science courses"
-  - "Curator (2005-2007): Taught java-courses at the university"
-
+# Source data that the page does not show. Kept for reuse.
+archive:
+  skills:
+    - "Programming & Frameworks: Java, Spring, Python, TS/JS, React/Vue/Svelte, HTML, CSS, Mobile Development"
+    - "AI & Machine Learning: LLM Integration (OpenAI, Anthropic Claude), RAG Systems, Agentic AI Architectures"
+    - "Cloud & DevOps: Docker, Kubernetes, CI/CD (Jenkins), AWS, Microservices Architecture, Infrastructure as Code"
+    - "Databases: PostgreSQL, MySQL, MongoDB"
+    - "Development Tools: Git, IntelliJ IDEA, Linux, macOS"
+  extraExperience:
+    - "Courses: Coursera (FunProg, Scala, 2014), Stanford Online (ML, Octave, 2011)"
+    - "Certificate: SQL DML Specialist [All requirements] #B08019015/03.01.2008, (sql-ex.ru)"
+    - "Instructor (2007-2010): Taught full-credit Computer Science courses"
+    - "Curator (2005-2007): Taught java-courses at the university"
+  interests: Programming, IoT, astrophysics, traveling, hiking, jogging, martial arts, argentine tango

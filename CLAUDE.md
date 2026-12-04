@@ -20,7 +20,8 @@ There are no tests or linters. The check is `pnpm run render`: Handlebars runs i
 
 ## Notes
 
-- Skills and achievements are rendered with `{{{ }}}`, so HTML in those YAML strings is output unescaped.
+- `data.yaml` is the source of truth; never delete data from it. Each job in `experience` has `display: full | brief | hidden`. `project()` in `render.js` turns it into `fullJobs`, `briefJobs` and `briefTerm` for the template, and fails the build on an unknown value. Fields the page does not show (`archive`, `technologies`, education `description`) are kept for reuse.
+- Achievements are rendered with `{{{ }}}`, so HTML in those YAML strings is output unescaped.
 - `resume.html` is a legacy hand-written file from the first commits; the pipeline does not use or deploy it.
 
 ## Deploy

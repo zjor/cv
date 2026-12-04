@@ -19,11 +19,39 @@ const copyStatic = () => {
     }
 }
 
+const DISPLAY_MODES = ['full', 'brief', 'hidden']
+
+// Builds the view the template needs from the source data.
+// Each job has `display`: full (all details), brief (one line), hidden (kept in data, not shown).
+const project = data => {
+    for (const job of data.experience) {
+        job.display = job.display || 'full'
+        job.url = job.url || null
+        if (!DISPLAY_MODES.includes(job.display)) {
+            throw new Error(`${job.position}: display must be one of ${DISPLAY_MODES.join(', ')}, got "${job.display}"`)
+        }
+    }
+    const years = job => job.term.match(/\d{4}|present/g)
+    const yearRange = (from, to) => (from === to ? from : `${from} – ${to}`)
+
+    const fullJobs = data.experience.filter(job => job.display === 'full')
+    const briefJobs = data.experience
+        .filter(job => job.display === 'brief')
+        .map(job => {
+            const y = years(job)
+            return { ...job, years: yearRange(y[0], y[y.length - 1]) }
+        })
+    const allYears = briefJobs.flatMap(years).filter(y => y !== 'present').map(Number)
+    const briefTerm = briefJobs.length ? yearRange(Math.min(...allYears), Math.max(...allYears)) : ''
+
+    return { ...data, fullJobs, briefJobs, hasBriefJobs: briefJobs.length > 0, briefTerm }
+}
+
 const render = () => {
     // strict: a placeholder that does not exist in data.yaml fails the build
     const template = Handlebars.compile(fs.readFileSync(TEMPLATE, 'utf8'), { strict: true })
     const data = jsyaml.load(fs.readFileSync(DATA, 'utf8'))
-    const html = template(data)
+    const html = template(project(data))
 
     fs.mkdirSync(DIST, { recursive: true })
     fs.writeFileSync(OUTPUT_HTML, html)
